@@ -1,0 +1,30 @@
+[project]
+name = "milon-logistics-ops"
+version = "0.1.0"
+description = "RAG-based logistics operations customer care chatbot"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain",
+    "langchain-core",
+    "langchain-chroma",
+    "langchain-groq",
+    "langchain-huggingface",
+    "chromadb",
+    "sentence-transformers",
+    "pandas",
+    "python-dotenv",
+    "streamlit",
+    "fpdf2",
+    "pypdf",
+    "langchain-community",
+    "langchain-text-splitters",
+    "watchdog",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = []
+py-modules = ["app", "ingest_faq", "ingest_pdf", "ingest_tickets", "main", "rag_chain", "retriever"]
